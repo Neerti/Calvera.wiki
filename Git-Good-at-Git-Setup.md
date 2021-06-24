@@ -1,4 +1,4 @@
-This is a guide ported from Polaris (https://github.com/PolarisSS13/Polaris/wiki/Git-Good-at-Git---Setup)
+This guide was ported from Polaris (https://github.com/PolarisSS13/Polaris/wiki/Git-Good-at-Git---Setup)
 
 This is a guide to learn how to get started with contributing to the code in as little time as possible.  This guide uses the TortoiseGit client, which allows you to run Git commands without having to open a command line interface.  Note that this means that this is a Windows only guide.  If you are not using Windows, there are other Git clients that should work with your OS, with their own documentation.
 
@@ -39,10 +39,10 @@ Now for the part we've been waiting for.  We'll be able to do most things withou
 ## Step 5 - Forking the Code
 Now, we need a copy of the code that you can play with, first we need a fork.
 * If you haven't already, log into Github.
-* Go to https://github.com/PolarisSS13/Polaris
+* Go to https://github.com/Neerti/Calvera
 * Click the 'Fork' button.
 * The page you should be redirected to is now your Fork, which is a copy of the code, that you will be pushing updates to later on, and making Pull Requests from here to the main server branch.
-* Copy the HTTPS URL of your fork, it should look something like https://github.com/NAME/Polaris , with NAME being your username.
+* Copy the HTTPS URL of your fork, it should look something like https://github.com/NAME/Calvera , with NAME being your username.
 
 ## Step 6 - Cloning
 We have a nice fork with a copy of the code, but we actually need the code on your system in order for you to make changes.  We're now going to make a copy of the copy of the source code .
@@ -54,12 +54,12 @@ We have a nice fork with a copy of the code, but we actually need the code on yo
 
 ## Step 7 - Setting up TortoiseGit
 After we're done downloading the source, we need to do some one-time setup for TortiseGit.
-* Right click on the folder that was created (usually called Polaris), and go to TortoiseGit and then click on Settings.
+* Right click on the folder that was created (usually called Calvera), and go to TortoiseGit and then click on Settings.
 * Click on Remote under Git.
 * There should be one thing on the list **origin**.  This is where your fork on Github is.
 * You're now adding the main repository as a source you can pull updates from.
 * In the Remote box type in **upstream**.
-* In the URL box put: https://github.com/PolarisSS13/Polaris.git
+* In the URL box put: https://github.com/Neerti/Calvera.git
 * Click Add New/Save.
 * Click Ok.
 
