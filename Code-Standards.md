@@ -6,14 +6,16 @@ This is a collection of requirements that code submitted to Calvera must follow 
 Code that already exists in the repo may actually not be compliant with these rules. It's strongly encouraged to fix that while editing that code.
 
 ## Mapping
-### Map Format
+### TGM Map Format Is Required
 All map files submitted to the repo must be in TGM format. This is to cut down on diff size and reduce the odds of map merge conflicts.
 Maps already in the repo may not already be TGM, but should be converted to TGM if modified.
 
-[StrongDMM](https://github.com/SpaiR/StrongDMM) can open and save in both native and TGM format. Dreammaker can open both TGM and native, but can only save in native.
+[StrongDMM](https://github.com/SpaiR/StrongDMM) is the preferred way to edit maps, as it can save in TGM. You should configure it to always save in TGM, to be sure.
+
+Dreammaker can still open map files saved in TGM format, but it can only save in native format.
 
 ## Type Paths
-### Absolute vs Relative Path Definitions
+### Paths Must Be Absolute
 An 'absolute' path define is one that has the whole path in one line, for example,
 ```
 /mob/living
@@ -37,10 +39,53 @@ A 'relative' path define is one that has the path split between different lines,
 
 All typepath definitions are required to be absolute. Some really old code may still exist in relative form. They should be converted to absolute when feasible.
 
+## Indentation
+All `.dm` code must be indented using tabs, and not spaces.
+
 ## Operators
 ### Do Not Use Colon (`:`) Operator
 The colon operator `:` acts similar to `.`, as both are used to access variables on an object. The big difference is that `.` requires that the object actually has the variable. The compiler knows whether or not the object has the variable by having the object be typecasted. The `:` operator, on the other hand, does not require that the object actually has the var, and instead has the compiler 'trust' you that you know what you're doing.
 
-Using `:` is disallowed, as it deliberately lacks the compile-time checks of `.`, and thus changes to the code could cause errors that are unlikely to be caught until after something breaks. Accessing a variable on an object must use the `.` operator, which means you will need to typecast the object.
+**Using `:` is disallowed**, as it deliberately lacks the compile-time checks of `.`, and thus changes to the code could cause errors that are unlikely to be caught until after something breaks. Accessing a variable on an object must use the `.` operator, which means you will need to typecast the object.
 
 Note that using `.` can still cause issues. There are a few situations where `.` acts more like `:`, such as doing `var/foo = list_instance[1].bar`. The linter will warn you if you do that.
+
+The compiler also cannot protect you if you typecast a variable to a specific object type, but then put an unrelated object in it instead.
+
+## Icon Manipulation
+### Prefer `/image` Over `/icon`
+`/image` is more efficient and should generally be used in place of `/icon` whenever possible.
+
+## Do Not Use `goto`
+
+## Prefer Constants Over Magic Numbers/Bare Strings
+'Magic Number' refers to "Unique values with unexplained meaning or multiple occurrences which could (preferably) be replaced with named constants", according to [Wikipedia](https://en.wikipedia.org/wiki/Magic_number_(programming)).
+
+'Bare String' refers to using a string as a literal, especially when used to compare values or otherwise in a logic context, such as inside an if statement (`if(foo == "bar")`) statement, or an associative list index (`var/foo = assoc_list["bar"]`).
+
+In both cases, using a constant value instead of a number or string literal is better. Generally, using a `#define` is the best way to accomplish that, as it allows for giving context, and protects from typos.
+
+
+## Style
+These are more subjective compared to the above requirements.
+### Variable Names
+Object members (aka variables attached to objects) should be cased with `underscore_delimiter_case`, for example, `var/foo = "bar"`, and not `var/Foo` or `var/FOO`.
+
+Temporary variables in local scope can be capitalized, and oftentimes consists of one or two letters that abbreviate the casted typepath, e.g. `var/mob/M` or `var/atom/movable/AM`.
+
+### Proc/Verb Names
+The three most common casings in the code is camelCase, Pascal case, and underscore_delimiter_case.
+
+underscore_delimiter_case is the preferred casing to use.
+
+### Typepaths
+Typepaths should be all lowercase, e.g. `/mob/living/foo`, and not `/mob/living/Foo`
+
+### Pre-Processor Macros
+Macros (aka `#define`s) should be in all uppercase.
+
+### Object Names
+The string inside of `name` on all `/atom`s should generally be in all lowercase, unless the `/atom` in question is a `/mob` with an actual name, like Ian. 'Generic' mobs without a proper name should still use lowercase for their name string.
+
+
+
