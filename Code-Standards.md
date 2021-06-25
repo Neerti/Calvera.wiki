@@ -52,8 +52,7 @@ Note that using `.` can still cause issues. There are a few situations where `.`
 
 The compiler also cannot protect you if you typecast a variable to a specific object type, but then put an unrelated object in it instead.
 
-## Icon Manipulation
-### Prefer `/image` Over `/icon`
+## Prefer `/image` Over `/icon`
 `/image` is more efficient and should generally be used in place of `/icon` whenever possible.
 
 ## Do Not Use `goto`
@@ -65,18 +64,31 @@ The compiler also cannot protect you if you typecast a variable to a specific ob
 
 In both cases, using a constant value instead of a number or string literal is better. Generally, using a `#define` is the best way to accomplish that, as it allows for giving context, and protects from typos.
 
+## String Formatting
+The BYOND text macros for color (e.g. `"\red Foo"`) are depreciated. Use span classes instead (like `"<span class='danger'>Foo</span>"`.
 
-## Style
+You can use helper macros like `SPAN_DANGER()` to reduce typing, like `"[SPAN_DANGER("Foo")]"`
+
+## Message Outputting
+The traditional way to display a message of text to a player is with `mob_ref << "Blah blah."`.
+
+This is however outdated, and now it is much more preferred to use `to_chat(mob_ref, "Blah blah.")` instead, which will accomplish what the old way did but allow for future functionality by redirecting most output to a common proc.
+
+# Style
 These are more subjective compared to the above requirements.
+
+## Casing
+The three most common casings in the code is camelCase, Pascal case, and underscore_delimiter_case.
+
+underscore_delimiter_case is the preferred casing to use in a `.dm` file, however all three are accepted.
+
 ### Variable Names
 Object members (aka variables attached to objects) should be cased with `underscore_delimiter_case`, for example, `var/foo = "bar"`, and not `var/Foo` or `var/FOO`.
 
-Temporary variables in local scope can be capitalized, and oftentimes consists of one or two letters that abbreviate the casted typepath, e.g. `var/mob/M` or `var/atom/movable/AM`.
+Temporary variables in local scope can be capitalized, and oftentimes consists of one or two letters that abbreviate the casted typepath. Commonly used examples are `var/atom/A`, `var/mob/M`, `var/atom/movable/AM`, and `var/mob/living/carbon/human/H`.
 
 ### Proc/Verb Names
-The three most common casings in the code is camelCase, Pascal case, and underscore_delimiter_case.
 
-underscore_delimiter_case is the preferred casing to use.
 
 ### Typepaths
 Typepaths should be all lowercase, e.g. `/mob/living/foo`, and not `/mob/living/Foo`
@@ -85,7 +97,7 @@ Typepaths should be all lowercase, e.g. `/mob/living/foo`, and not `/mob/living/
 Macros (aka `#define`s) should be in all uppercase.
 
 ### Object Names
-The string inside of `name` on all `/atom`s should generally be in all lowercase, unless the `/atom` in question is a `/mob` with an actual name, like Ian. 'Generic' mobs without a proper name should still use lowercase for their name string.
+The string inside of `name` on all `/atom`s should generally be in all lowercase, unless the `/atom` in question is a `/mob` with an actual name, like Ian, which in that case, the name should be capitalized. 'Generic' mobs without a proper name should still use lowercase for their name string.
 
 
 
