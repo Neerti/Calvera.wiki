@@ -3,6 +3,7 @@ The format and a number of guides were adapted from Polaris's GitHub wiki.
 This will hopefully be helpful later.
 
 **Code Submission Rules**
+
 Coming hopefully soon.
 
 **Git Good at Git**
@@ -14,6 +15,7 @@ Coming hopefully soon.
 * [Standards](https://github.com/Neerti/Calvera/wiki/Code-Standards)
 
 **Instructions & Design**
+
 Coming hopefully soon.
 
 **Server Setup**
