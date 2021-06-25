@@ -1,5 +1,6 @@
 Welcome to the Calvera wiki!
-This will actually be helpful later.
+The format and a number of guides were adapted from Polaris's GitHub wiki.
+This will hopefully be helpful later.
 
 **Code Submission Rules**
 Coming hopefully soon.
@@ -17,3 +18,6 @@ Coming hopefully soon.
 
 **Server Setup**
 * [Webhook Integration](https://github.com/Neerti/Calvera/wiki/Webhooks)
+
+**Philosophy**
+* [Calvera Overview]
