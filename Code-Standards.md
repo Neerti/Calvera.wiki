@@ -100,7 +100,7 @@ if(foo)
 These are more subjective compared to the above requirements.
 
 ## Casing
-The three most common casings in the code is camelCase, Pascal case, and underscore_delimiter_case.
+The three most common casings in the code is camelCase, PascalCase, and underscore_delimiter_case.
 
 underscore_delimiter_case is the preferred casing to use in a `.dm` file, however all three are accepted.
 
