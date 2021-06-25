@@ -119,8 +119,8 @@ Macros (aka `#define`s) should be in all uppercase.
 The string inside of `name` on all `/atom`s should generally be in all lowercase, e.g. `"floor"`, `"steel table"`, and `"emergency softsuit"`.
 Exceptions include:
 * The `/atom` in question is a `/mob` with an actual name, like `"Ian"`, which in that case, the name should be capitalized. 'Generic' mobs without a proper name should still use lowercase for their name string (like `"space carp"`).
-* Area names can be capitalized, such as `"Kitchen"`.
-* Airlocks can have capitalized names if they describe where the airlock goes, e.g. `"Bridge"`.
+* Area names can be capitalized, such as `"Kitchen"`. The `\improper` text macro should precede the name.
+* Airlocks can have capitalized names if they describe where the airlock goes, e.g. `"Bridge"`. The `\improper` text macro should precede the name.
 
 
 
