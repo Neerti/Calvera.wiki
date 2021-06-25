@@ -56,7 +56,7 @@ Note that using `.` can still cause issues. There are a few situations where `.`
 The compiler also cannot protect you if you typecast a variable to a specific object type, but then put an unrelated object in it instead.
 
 ## Prefer `/image` Over `/icon`
-`/image` is more efficient and should generally be used in place of `/icon` whenever possible.
+`/image` is more efficient and should generally be used in place of `/icon` whenever possible. The reason for it being more efficient is that new `/icon`s have to be sent to every client's resource cache, causing significant network overhead.
 
 ## Do Not Use `goto`
 
