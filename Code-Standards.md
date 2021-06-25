@@ -67,7 +67,7 @@ In both cases, using a constant value instead of a number or string literal is b
 ## String Formatting
 The BYOND text macros for color (e.g. `"\red Foo"`) are depreciated. Use span classes instead (like `"<span class='danger'>Foo</span>"`.
 
-You can use helper macros like `SPAN_DANGER()` to reduce typing, like `"[SPAN_DANGER("Foo")]"`
+You can use helper macros like `SPAN_DANGER()` to reduce typing, like `SPAN_DANGER("Foo")`
 
 ## Message Outputting
 The traditional way to display a message of text to a player is with `mob_ref << "Blah blah."`.
