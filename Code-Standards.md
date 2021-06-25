@@ -5,7 +5,8 @@ This is a collection of requirements that code submitted to Calvera must follow 
 
 Code that already exists in the repo may actually not be compliant with these rules. It's strongly encouraged to fix that while editing that code.
 
-## Mapping
+
+# Mapping
 ### TGM Map Format Is Required
 All map files submitted to the repo must be in TGM format. This is to cut down on diff size and reduce the odds of map merge conflicts.
 Maps already in the repo may not already be TGM, but should be converted to TGM if modified.
@@ -13,6 +14,8 @@ Maps already in the repo may not already be TGM, but should be converted to TGM 
 [StrongDMM](https://github.com/SpaiR/StrongDMM) is the preferred way to edit maps, as it can save in TGM. You should configure it to always save in TGM, to be sure.
 
 Dreammaker can still open map files saved in TGM format, but it can only save in native format.
+
+# Code
 
 ## Type Paths
 ### Paths Must Be Absolute
