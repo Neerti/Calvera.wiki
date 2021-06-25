@@ -68,7 +68,7 @@ The compiler also cannot protect you if you typecast a variable to a specific ob
 In both cases, using a constant value instead of a number or string literal is better. Generally, using a `#define` is the best way to accomplish that, as it allows for giving context, and protects from typos.
 
 ## String Formatting
-The BYOND text macros for color (e.g. `"\red Foo"`) are depreciated. Use span classes instead (like `"<span class='danger'>Foo</span>"`.
+The BYOND text macros for color (e.g. `"\red Foo"`) are deprecated. Use span classes instead (like `"<span class='danger'>Foo</span>"`.
 
 You can use helper macros like `SPAN_DANGER()` to reduce typing, like `SPAN_DANGER("Foo")`
 
