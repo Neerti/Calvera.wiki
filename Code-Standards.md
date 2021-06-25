@@ -19,10 +19,10 @@ Dreammaker can still open map files saved in TGM format, but it can only save in
 An 'absolute' path define is one that has the whole path in one line, for example,
 ```
 /mob/living
-    var/foo = FALSE
+    var/is_foo = FALSE
 
 /mob/living/foo
-    foo = TRUE
+    is_foo = TRUE
     var/bar = TRUE
 ```
 
@@ -30,10 +30,10 @@ A 'relative' path define is one that has the path split between different lines,
 ```
 /mob
     /living
-        var/foo = FALSE
+        var/is_foo = FALSE
 
         /foo
-            foo = TRUE
+            is_foo = TRUE
             var/bar = TRUE
 ```
 
