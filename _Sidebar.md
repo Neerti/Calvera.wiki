@@ -8,4 +8,4 @@
 * Server Setup
     * [Discord Webhook Integration](https://github.com/Neerti/Calvera/wiki/Discord-Webhook-Integration-Setup)
 * Philosophy
-    * [Overview](https://github.com/Neerti/Calvera/wiki/Philosophy---Overview) 
+    * [Overview](https://github.com/Neerti/Calvera/wiki/Overview) 
