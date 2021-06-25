@@ -1,10 +1,13 @@
-This page was ported from Polaris (https://github.com/PolarisSS13/Polaris/wiki/Code-Standards) and then adapted.
-The original genesis for this is the standards page for NTstation (https://github.com/NTStation/NTstation13)
-
 This is a collection of requirements that code submitted to Calvera must follow in order to be accepted. Failing to follow these requirements may result in being asked to change your code.
 
 Code that already exists in the repo may actually not be compliant with these rules. It's strongly encouraged to fix that while editing that code.
 
+# Acknowledgements
+Writing this was helped by looking at a number of other codebases' standards.
+* https://github.com/PolarisSS13/Polaris/wiki/Code-Standards
+* https://github.com/NTStation/NTstation13
+* https://github.com/NebulaSS13/Nebula/blob/dev/CONTRIBUTING.md
+* https://github.com/tgstation/tgstation/blob/master/.github/CONTRIBUTING.md
 
 # Mapping
 ### TGM Map Format Is Required
