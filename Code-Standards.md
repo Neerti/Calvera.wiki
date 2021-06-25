@@ -77,6 +77,22 @@ The traditional way to display a message of text to a player is with `mob_ref <<
 
 This is however outdated, and now it is much more preferred to use `to_chat(mob_ref, "Blah blah.")` instead, which will accomplish what the old way did but allow for future functionality by redirecting most output to a common proc.
 
+## Setting `loc`
+Unless you have a really good reason, you should never directly set `loc`, like this:
+```
+var/turf/foo = locate(50, 50, 1)
+if(foo)
+    bar.loc = foo
+```
+You should avoid setting an atom's loc variable as a means of teleporting it somewhere else. The reason for this is that setting loc directly does not inform the atom that it moved, or that if the atom was inside something, that it is now outside it, which can cause things to break.
+
+Instead, use the forceMove() proc, which will unconditionally move the atom to where you want it to go but also tell everything that it has moved. Here is a better way to teleport objects.
+```
+var/turf/foo = locate(50, 50, 1)
+if(foo)
+    bar.forceMove(foo)
+```
+
 # Style
 These are more subjective compared to the above requirements.
 
