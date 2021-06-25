@@ -22,4 +22,4 @@ Coming hopefully soon.
 * [Webhook Integration](https://github.com/Neerti/Calvera/wiki/Webhooks)
 
 **Philosophy**
-* [Calvera Overview]
+* [Calvera Overview](https://github.com/Neerti/Calvera/wiki/Philosophy-Overview)
