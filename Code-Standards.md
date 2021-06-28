@@ -5,7 +5,7 @@ Code that already exists in the repo may actually not be compliant with these ru
 # Acknowledgements
 Writing this was helped by looking at a number of other codebases' standards.
 * https://github.com/PolarisSS13/Polaris/wiki/Code-Standards
-* https://github.com/NTStation/NTstation13
+* https://github.com/NTStation/NTstation13/wiki/Code-Standards
 * https://github.com/NebulaSS13/Nebula/blob/dev/CONTRIBUTING.md
 * https://github.com/tgstation/tgstation/blob/master/.github/CONTRIBUTING.md
 
